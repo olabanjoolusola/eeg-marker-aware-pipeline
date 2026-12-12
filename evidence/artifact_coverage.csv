@@ -1,0 +1,7 @@
+policy,n_spectral,min_common,median_common,n_fixed9_active,n_fixed9_passive,n_within
+ica,15,9,14.0,8,7,8
+notch50,15,9,13.0,8,7,8
+primary,15,9,13.0,8,7,8
+proxy,14,0,11.0,6,6,8
+strict100,15,3,6.0,2,4,8
+strict150,15,7,11.0,6,5,8

@@ -1,0 +1,386 @@
+{
+  "dataset": "EEG RKI",
+  "openneuro_version": "ds008496 v1.0.3",
+  "openneuro_doi": "10.18112/openneuro.ds008496.v1.0.3",
+  "upstream_tree": "fc5f2b1140632268dde9497b51bb3b88f221a274",
+  "upstream_tree_url": "https://api.github.com/repos/OpenNeuroDatasets/ds008496/git/trees/1.0.3?recursive=1",
+  "retrieval_mirror": "https://data.nemar.org/on008496/v1.0.0.zip",
+  "mirror_doi": "10.82901/nemar.on008496",
+  "manifest_scope": "30 original annex-backed recording files and all 48 metadata files used by the analysis; do not distribute the recording data.",
+  "recordings": [
+    {
+      "path": "sub-001/eeg/sub-001_task-activeai_eeg.fdt",
+      "size_bytes": 139452416,
+      "sha256": "b85f070031fd9972392ef801b64b0ce608f0fb18a9b5a6fded25722ad14e7087",
+      "annex_pointer_blob_sha": "06552a849cfd896b9d87ffab634e0967f938a3e4"
+    },
+    {
+      "path": "sub-001/eeg/sub-001_task-activeai_eeg.set",
+      "size_bytes": 4832896,
+      "sha256": "943812def740a3127cdc82a56bc615975ed0c763695da70f6338425face4aba4",
+      "annex_pointer_blob_sha": "4fa706c9730054df81d2ef004066e7e802176f26"
+    },
+    {
+      "path": "sub-002/eeg/sub-002_task-activeai_eeg.fdt",
+      "size_bytes": 153661440,
+      "sha256": "dfae62b919682e5133e23a6cf635bd1ee77ff93feb205388d9937f84740ed00b",
+      "annex_pointer_blob_sha": "002d1565eab544f16902bc2b808d40e25ca4cf6a"
+    },
+    {
+      "path": "sub-002/eeg/sub-002_task-activeai_eeg.set",
+      "size_bytes": 5146792,
+      "sha256": "e04f3bb9cf608c9cfd2ded387746dcab11242d61e617d68809c3681f2780a56e",
+      "annex_pointer_blob_sha": "8af1b42d3d66bc15b3522ac201a6759f1d72427f"
+    },
+    {
+      "path": "sub-003/eeg/sub-003_task-activeai_eeg.fdt",
+      "size_bytes": 185175040,
+      "sha256": "3e5e0a9e8a6c4bb24d009f59a04f32afadff9589b6b80a45ceaa7bb57dba4cb4",
+      "annex_pointer_blob_sha": "b549fe7db08dbc125bf019e24e15deef6d3ff514"
+    },
+    {
+      "path": "sub-003/eeg/sub-003_task-activeai_eeg.set",
+      "size_bytes": 6302808,
+      "sha256": "8d577fb2a7fc2121adebadebeed869c64e640514b64d732de3a9518b827c852a",
+      "annex_pointer_blob_sha": "29bbd41dd42614571b199371903668125ba5123c"
+    },
+    {
+      "path": "sub-004/eeg/sub-004_task-activeai_eeg.fdt",
+      "size_bytes": 134123520,
+      "sha256": "f31354c8c3f70f1d1c49a4eb1941ffdc44e262cd7eb4fd62196e0982ae6fb7ff",
+      "annex_pointer_blob_sha": "4d1f1c23aba33ede5d96d8f5d6ed4aa73dbca859"
+    },
+    {
+      "path": "sub-004/eeg/sub-004_task-activeai_eeg.set",
+      "size_bytes": 4495528,
+      "sha256": "6405b4594ce434e8808e032caa3088cd7638628030c7b9d59ac0c1bbbdce8c23",
+      "annex_pointer_blob_sha": "f19a9f5b1dc5e17c6cd1765c1ecbc44bba92b433"
+    },
+    {
+      "path": "sub-005/eeg/sub-005_task-activeai_eeg.fdt",
+      "size_bytes": 128778240,
+      "sha256": "e136de687dde6e75fbe014405194c634fe63f910695371fdec0a8e118375fb80",
+      "annex_pointer_blob_sha": "22108070daf5cab89bc5f5c11f8260603a237cb0"
+    },
+    {
+      "path": "sub-005/eeg/sub-005_task-activeai_eeg.set",
+      "size_bytes": 4317360,
+      "sha256": "9e650c6f690c535225e71dcbd8cdbe7f54c327b2e4996e772e3c027f0ec8386b",
+      "annex_pointer_blob_sha": "6e1d47cc8aeb6a15fb8201a989095a6379ba2d19"
+    },
+    {
+      "path": "sub-006/eeg/sub-006_task-activeai_eeg.fdt",
+      "size_bytes": 119009280,
+      "sha256": "b2697c3e044f5762c071880fe5d271449b14b90d281bfb998c8c93f8a4d2692e",
+      "annex_pointer_blob_sha": "4deb658774a78865a8d3f31aaf9d32201037170b"
+    },
+    {
+      "path": "sub-006/eeg/sub-006_task-activeai_eeg.set",
+      "size_bytes": 3991720,
+      "sha256": "701a377d7683990ac93232c8b5664fb1324b02c174c7cf9627f27daa3a87bf2a",
+      "annex_pointer_blob_sha": "c79fb761c5ac99b8e30fd40b8e1c8c11593d44b4"
+    },
+    {
+      "path": "sub-007/eeg/sub-007_task-activeai_eeg.fdt",
+      "size_bytes": 131481600,
+      "sha256": "5425a2fb5216facb030119e706e7bcae45fbeaf342bcd31af91a81f1c309b8fc",
+      "annex_pointer_blob_sha": "6cfbdcf6e93325838c8974921ec468a9de957855"
+    },
+    {
+      "path": "sub-007/eeg/sub-007_task-activeai_eeg.set",
+      "size_bytes": 4407472,
+      "sha256": "c16749ae60ccd9e229004b09673183eabbc4ef0e6d3bc44b30144c72d316d33b",
+      "annex_pointer_blob_sha": "df169e4627c3c503c34c8025920bd2e190929d8a"
+    },
+    {
+      "path": "sub-008/eeg/sub-008_task-activeai_eeg.fdt",
+      "size_bytes": 143400960,
+      "sha256": "6eba0300d0c3a04756e39d39c4bf3d86ec7e52fadaac819bb98291c567a097b5",
+      "annex_pointer_blob_sha": "987f309e58dddc44d763886a7f9327f8659facf4"
+    },
+    {
+      "path": "sub-008/eeg/sub-008_task-activeai_eeg.set",
+      "size_bytes": 4804776,
+      "sha256": "9396df20cb915fc9c1571d0201b463c8cf3901a4362ee48905991aa9ab88ba2e",
+      "annex_pointer_blob_sha": "d2ed798ce054fe36ebc080d627e329472acad791"
+    },
+    {
+      "path": "sub-009/eeg/sub-009_task-passiveai_eeg.fdt",
+      "size_bytes": 10874880,
+      "sha256": "da23e4fe734155405e60efc00a77302cd274038892f400103514337c00f87f77",
+      "annex_pointer_blob_sha": "3fffeba06bce1e61ca660d0bbe996183714d6faf"
+    },
+    {
+      "path": "sub-009/eeg/sub-009_task-passiveai_eeg.set",
+      "size_bytes": 387256,
+      "sha256": "4d94c9534f70732730001e428689af1c6c13e6a70ee5d96c0e2e6f428f8467f7",
+      "annex_pointer_blob_sha": "a34652adf8e10fab70b831c13d55e386c7087218"
+    },
+    {
+      "path": "sub-010/eeg/sub-010_task-passiveai_eeg.fdt",
+      "size_bytes": 15790080,
+      "sha256": "401cbcb44ef72e846d32375c00ada5e80ea3b18266ddf6d7c62deacf71176ddc",
+      "annex_pointer_blob_sha": "7b9b3bce9609ec7fea9838d6d347f108f5c304df"
+    },
+    {
+      "path": "sub-010/eeg/sub-010_task-passiveai_eeg.set",
+      "size_bytes": 551096,
+      "sha256": "b2ba5608416f1d92f250e599ed0a1817f5df5fa1043cbe275c2421d41751ba74",
+      "annex_pointer_blob_sha": "8ca57886825e6a7fb0d3a07af95ccbf17647669f"
+    },
+    {
+      "path": "sub-011/eeg/sub-011_task-passiveai_eeg.fdt",
+      "size_bytes": 9216000,
+      "sha256": "cf137a63e5eb2c35f4651c09656f4b89c596ecf5a8aa4186d9dc6575c878bf74",
+      "annex_pointer_blob_sha": "71d46b9121735fa0be855c03d8c0a71a696ce50c"
+    },
+    {
+      "path": "sub-011/eeg/sub-011_task-passiveai_eeg.set",
+      "size_bytes": 331960,
+      "sha256": "feb855f91edfeb9ad0a81e4bdc2ebd12ce9b3aef06e04208d8d92f4a0cc6bb8e",
+      "annex_pointer_blob_sha": "05f020b762e0c42bfdb5bb972e07c8a5988f65cf"
+    },
+    {
+      "path": "sub-012/eeg/sub-012_task-passiveai_eeg.fdt",
+      "size_bytes": 12349440,
+      "sha256": "350cf50b634844e9a4e2da93d78de6871982713848324ba9f29e86e6bb53f149",
+      "annex_pointer_blob_sha": "c8349b70532982529e011a267d74acdcd2622f7d"
+    },
+    {
+      "path": "sub-012/eeg/sub-012_task-passiveai_eeg.set",
+      "size_bytes": 436408,
+      "sha256": "023738dc1d103e77191061a226729b95b6ad3c86ceae81f1a733e5086b7aca2c",
+      "annex_pointer_blob_sha": "f2b0b05ff1511bbba2ef5f9402681632863f443b"
+    },
+    {
+      "path": "sub-013/eeg/sub-013_task-passiveai_eeg.fdt",
+      "size_bytes": 10037248,
+      "sha256": "6c0b8f539b32bcc5fd809e53a492bf6a8d4dee4e99057418d9918077f6617951",
+      "annex_pointer_blob_sha": "f4a5b4de7a9a31f698f8bd4912c0cb59b5db9d9a"
+    },
+    {
+      "path": "sub-013/eeg/sub-013_task-passiveai_eeg.set",
+      "size_bytes": 370312,
+      "sha256": "3973c674336b924c7347c78ec42f38f03f8860992c5519a4f4fc5731b338817e",
+      "annex_pointer_blob_sha": "e3303d34b8e31aa9a7571070b23171eb97f480d9"
+    },
+    {
+      "path": "sub-014/eeg/sub-014_task-passiveai_eeg.fdt",
+      "size_bytes": 9768960,
+      "sha256": "314a0ce378f353f52fc6cd95d055f0d51d89415e99be7f22194e059bf10dd7a7",
+      "annex_pointer_blob_sha": "565dabb4d9aedfbb236009135c45758d23690a99"
+    },
+    {
+      "path": "sub-014/eeg/sub-014_task-passiveai_eeg.set",
+      "size_bytes": 350392,
+      "sha256": "47836dd3fe8ee17ff44869636faf7cbb90deb6345e0d1be2ee44bd83857125d5",
+      "annex_pointer_blob_sha": "472bac92743f0fe57f6a6bccef27c99f5b9367f7"
+    },
+    {
+      "path": "sub-015/eeg/sub-015_task-passiveai_eeg.fdt",
+      "size_bytes": 10014720,
+      "sha256": "e35e520291b5b49dbadc61fababc92e5986141a66252c8dd32653a704b8d59b1",
+      "annex_pointer_blob_sha": "b2141d87e401288235eb055ac4b08614eac82b6a"
+    },
+    {
+      "path": "sub-015/eeg/sub-015_task-passiveai_eeg.set",
+      "size_bytes": 358584,
+      "sha256": "5f46bbadac1032555c242e80115682334499906be588d9bd8979bb6be05ca405",
+      "annex_pointer_blob_sha": "b84e8fe5d66f6761d6fc23ce561df99e96b76ba1"
+    }
+  ],
+  "metadata": [
+    {
+      "path": "participants.tsv",
+      "git_blob_sha1": "d7414a4cdd6dd8f5f3e271ce5290275b0b01a68d"
+    },
+    {
+      "path": "sub-001/eeg/sub-001_task-activeai_channels.tsv",
+      "git_blob_sha1": "dcdc0fa06445020bddd5ea606f8888859057cffe"
+    },
+    {
+      "path": "sub-001/eeg/sub-001_task-activeai_eeg.json",
+      "git_blob_sha1": "10a32f641a46c8844be140089639931b671103eb"
+    },
+    {
+      "path": "sub-001/eeg/sub-001_task-activeai_events.tsv",
+      "git_blob_sha1": "ac277cf4ed7798bfac2b022da3114627086bc2e1"
+    },
+    {
+      "path": "sub-002/eeg/sub-002_task-activeai_channels.tsv",
+      "git_blob_sha1": "ffbd60d9064228060197404c06ec5b8ba7320f66"
+    },
+    {
+      "path": "sub-002/eeg/sub-002_task-activeai_eeg.json",
+      "git_blob_sha1": "435fa8d7d398402a1d74789f0166a835d9fef0c4"
+    },
+    {
+      "path": "sub-002/eeg/sub-002_task-activeai_events.tsv",
+      "git_blob_sha1": "26f00895ea22a247c94841dc4ef46de3f24884b1"
+    },
+    {
+      "path": "sub-003/eeg/sub-003_task-activeai_channels.tsv",
+      "git_blob_sha1": "8ba182faa2b333e6079289b30699ec4b51b6c994"
+    },
+    {
+      "path": "sub-003/eeg/sub-003_task-activeai_eeg.json",
+      "git_blob_sha1": "299283b643b9e5318b9770589d43cad1318187f0"
+    },
+    {
+      "path": "sub-003/eeg/sub-003_task-activeai_events.tsv",
+      "git_blob_sha1": "fddc3c844fb4d1d70e3dcc6fb4f11e22d97c4526"
+    },
+    {
+      "path": "sub-004/eeg/sub-004_task-activeai_channels.tsv",
+      "git_blob_sha1": "ffbd60d9064228060197404c06ec5b8ba7320f66"
+    },
+    {
+      "path": "sub-004/eeg/sub-004_task-activeai_eeg.json",
+      "git_blob_sha1": "b759c4376d638966921638f01ea80554d7c55195"
+    },
+    {
+      "path": "sub-004/eeg/sub-004_task-activeai_events.tsv",
+      "git_blob_sha1": "5ceeb298d50eb9f6fc5020e12c2ff88962ebf80d"
+    },
+    {
+      "path": "sub-005/eeg/sub-005_task-activeai_channels.tsv",
+      "git_blob_sha1": "ffbd60d9064228060197404c06ec5b8ba7320f66"
+    },
+    {
+      "path": "sub-005/eeg/sub-005_task-activeai_eeg.json",
+      "git_blob_sha1": "e124eb48a8ad84302fce2cfc2e65b06e8cca89fd"
+    },
+    {
+      "path": "sub-005/eeg/sub-005_task-activeai_events.tsv",
+      "git_blob_sha1": "545871a19e47d44528fbc8c4beb50808c1273b65"
+    },
+    {
+      "path": "sub-006/eeg/sub-006_task-activeai_channels.tsv",
+      "git_blob_sha1": "ffbd60d9064228060197404c06ec5b8ba7320f66"
+    },
+    {
+      "path": "sub-006/eeg/sub-006_task-activeai_eeg.json",
+      "git_blob_sha1": "31c5faf7b934fc31150b42a743aaca25c9836b3b"
+    },
+    {
+      "path": "sub-006/eeg/sub-006_task-activeai_events.tsv",
+      "git_blob_sha1": "6ef5ae13df6e528a1d0e3efb6916e556c7b258fa"
+    },
+    {
+      "path": "sub-007/eeg/sub-007_task-activeai_channels.tsv",
+      "git_blob_sha1": "ffbd60d9064228060197404c06ec5b8ba7320f66"
+    },
+    {
+      "path": "sub-007/eeg/sub-007_task-activeai_eeg.json",
+      "git_blob_sha1": "b5dfd815c7fc7ad12f4810f4c2e45fa40bf7ad07"
+    },
+    {
+      "path": "sub-007/eeg/sub-007_task-activeai_events.tsv",
+      "git_blob_sha1": "b826d4949f1423c2af78415ed37d4107655f96d4"
+    },
+    {
+      "path": "sub-008/eeg/sub-008_task-activeai_channels.tsv",
+      "git_blob_sha1": "ffbd60d9064228060197404c06ec5b8ba7320f66"
+    },
+    {
+      "path": "sub-008/eeg/sub-008_task-activeai_eeg.json",
+      "git_blob_sha1": "91dfdbd7e1c6008c45ae1ecf2ced163b010a277c"
+    },
+    {
+      "path": "sub-008/eeg/sub-008_task-activeai_events.tsv",
+      "git_blob_sha1": "b44df13b2bf4642cfade3a12f2dab1a465e928f9"
+    },
+    {
+      "path": "sub-009/eeg/sub-009_task-passiveai_channels.tsv",
+      "git_blob_sha1": "ffbd60d9064228060197404c06ec5b8ba7320f66"
+    },
+    {
+      "path": "sub-009/eeg/sub-009_task-passiveai_eeg.json",
+      "git_blob_sha1": "c47a000e4f9ccf6f35b70f68ea1a6b6edcbed16a"
+    },
+    {
+      "path": "sub-009/eeg/sub-009_task-passiveai_events.tsv",
+      "git_blob_sha1": "ae838fa7c29dd62d1d0e39f2299eae72e171cfa1"
+    },
+    {
+      "path": "sub-010/eeg/sub-010_task-passiveai_channels.tsv",
+      "git_blob_sha1": "ffbd60d9064228060197404c06ec5b8ba7320f66"
+    },
+    {
+      "path": "sub-010/eeg/sub-010_task-passiveai_eeg.json",
+      "git_blob_sha1": "1e5bef5c2db259883a28fe9685570d6ca759a612"
+    },
+    {
+      "path": "sub-010/eeg/sub-010_task-passiveai_events.tsv",
+      "git_blob_sha1": "8966824fefc73591da57bd9a620dd0efcc3189e6"
+    },
+    {
+      "path": "sub-011/eeg/sub-011_task-passiveai_channels.tsv",
+      "git_blob_sha1": "ffbd60d9064228060197404c06ec5b8ba7320f66"
+    },
+    {
+      "path": "sub-011/eeg/sub-011_task-passiveai_eeg.json",
+      "git_blob_sha1": "cb1047d24292e4707758fb3e671d8ac8b581b6e3"
+    },
+    {
+      "path": "sub-011/eeg/sub-011_task-passiveai_events.tsv",
+      "git_blob_sha1": "c3f3b7a50c038d34be315727bc9e810169523bcb"
+    },
+    {
+      "path": "sub-012/eeg/sub-012_task-passiveai_channels.tsv",
+      "git_blob_sha1": "ffbd60d9064228060197404c06ec5b8ba7320f66"
+    },
+    {
+      "path": "sub-012/eeg/sub-012_task-passiveai_eeg.json",
+      "git_blob_sha1": "dd7d1f36bf5794587ee9ec2b66d37d0bbec846c9"
+    },
+    {
+      "path": "sub-012/eeg/sub-012_task-passiveai_events.tsv",
+      "git_blob_sha1": "9353d063bd52edc1a8fdb769f38ed27711ec6e44"
+    },
+    {
+      "path": "sub-013/eeg/sub-013_task-passiveai_channels.tsv",
+      "git_blob_sha1": "dcdc0fa06445020bddd5ea606f8888859057cffe"
+    },
+    {
+      "path": "sub-013/eeg/sub-013_task-passiveai_eeg.json",
+      "git_blob_sha1": "9fb73a0afd6ea94aa1d7843fdbf82288cc354e03"
+    },
+    {
+      "path": "sub-013/eeg/sub-013_task-passiveai_events.tsv",
+      "git_blob_sha1": "7b8a5f41baece1999497aadb5abba8009ceb1356"
+    },
+    {
+      "path": "sub-014/eeg/sub-014_task-passiveai_channels.tsv",
+      "git_blob_sha1": "ffbd60d9064228060197404c06ec5b8ba7320f66"
+    },
+    {
+      "path": "sub-014/eeg/sub-014_task-passiveai_eeg.json",
+      "git_blob_sha1": "4d3e2a191069d9a3a4f44135972c320378a3e629"
+    },
+    {
+      "path": "sub-014/eeg/sub-014_task-passiveai_events.tsv",
+      "git_blob_sha1": "8ed36ffad35b73467fb8cbe78f4cbd94e90a5c37"
+    },
+    {
+      "path": "sub-015/eeg/sub-015_task-passiveai_channels.tsv",
+      "git_blob_sha1": "ffbd60d9064228060197404c06ec5b8ba7320f66"
+    },
+    {
+      "path": "sub-015/eeg/sub-015_task-passiveai_eeg.json",
+      "git_blob_sha1": "25546595edbb98f716c0b24ef02ecf1818f2b199"
+    },
+    {
+      "path": "sub-015/eeg/sub-015_task-passiveai_events.tsv",
+      "git_blob_sha1": "797029f040ff45a535ffd3675d44e908c3c7f5d3"
+    },
+    {
+      "path": "task-activeai_events.json",
+      "git_blob_sha1": "6faab4a3836a5bae7b1d6a8a3f246d5706eb7b6e"
+    },
+    {
+      "path": "task-passiveai_events.json",
+      "git_blob_sha1": "afb9ec3c8f0d1c5d9125fa0ec6469a21f63b9572"
+    }
+  ]
+}

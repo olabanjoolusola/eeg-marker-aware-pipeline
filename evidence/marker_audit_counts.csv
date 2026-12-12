@@ -1,0 +1,16 @@
+subject,group,pulse_count,raw_nonzero_samples,multi_sample_runs,embedded_event_entries,bids_event_rows,bids_raw_matches,embedded_bids_sample_agreement,n_signed_baselines,complete_active_cycles,first_cycle_position,raw_without_bids_match,independent_stream_match
+sub-001,Active,14,14,0,1,1,1,True,2,2,5.0,13,True
+sub-002,Active,15,15,0,1,1,1,True,2,2,5.0,14,True
+sub-003,Active,14,14,0,4,4,0,True,2,1,5.0,14,True
+sub-004,Active,15,15,0,1,1,1,True,2,2,5.0,14,True
+sub-005,Active,15,15,0,1,1,1,True,2,2,5.0,14,True
+sub-006,Active,15,15,0,1,1,1,True,2,2,5.0,14,True
+sub-007,Active,14,14,0,1,1,1,True,2,1,5.0,13,True
+sub-008,Active,16,16,0,1,1,1,True,2,2,6.0,15,True
+sub-009,Passive,7,7,0,1,1,1,True,2,0,,6,True
+sub-010,Passive,7,7,0,1,1,1,True,2,0,,6,True
+sub-011,Passive,7,7,0,1,1,1,True,2,0,,6,True
+sub-012,Passive,7,7,0,1,1,1,True,2,0,,6,True
+sub-013,Passive,7,7,0,1,1,1,True,2,0,,6,True
+sub-014,Passive,7,7,0,1,1,1,True,2,0,,6,True
+sub-015,Passive,7,7,0,1,1,1,True,2,0,,6,True

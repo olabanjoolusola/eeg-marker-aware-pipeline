@@ -1,0 +1,24 @@
+{
+  "status": "PASS",
+  "all_participants": 15,
+  "output_hashes_checked": 90,
+  "source_files_checked": 78,
+  "code_hashes_checked": 7,
+  "legacy_reference_manifest_sha256": "e1208da0b92cd078cb773b3da7c3a3d39f5cc5ee9bd025c20eacbac5f746cb11",
+  "raw_marker_pulses": 167,
+  "all_marker_checks": true,
+  "primary_estimator_max_abs_difference": 7.77156117238e-16,
+  "historical_benchmarks": 91,
+  "historical_matches": 91,
+  "selection_verification": {
+    "all_selected_epochs_phase_contained": true,
+    "earliest_primary_two_second_checks": true,
+    "common_task_used_for_both_baselines": true,
+    "total_selection_rows": 15102,
+    "primary_fixed9_rows": 405,
+    "within_first_cycle_rows": 288
+  },
+  "repeat_numeric_csvs_checked": 47,
+  "repeat_numeric_csvs_identical": 47,
+  "different_numeric_csvs": []
+}

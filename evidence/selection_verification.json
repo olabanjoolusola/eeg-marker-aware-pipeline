@@ -1,0 +1,8 @@
+{
+  "all_selected_epochs_phase_contained": true,
+  "earliest_primary_two_second_checks": true,
+  "common_task_used_for_both_baselines": true,
+  "total_selection_rows": 15102,
+  "primary_fixed9_rows": 405,
+  "within_first_cycle_rows": 288
+}

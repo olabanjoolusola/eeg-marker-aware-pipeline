@@ -1,6 +1,13 @@
-# Original EEG data and derivatives must remain outside version control
+# Source EEG and bulky/sensitive derived features must stay outside version control
 sub-*/
 derivatives/
+private_data/
+results/
+runs/
+run_*/
+verified_run/
+final_run/
+wheels/
 *.set
 *.fdt
 *.fif
