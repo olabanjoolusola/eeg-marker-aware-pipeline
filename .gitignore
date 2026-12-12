@@ -1,0 +1,24 @@
+# Original EEG data and derivatives must remain outside version control
+sub-*/
+derivatives/
+*.set
+*.fdt
+*.fif
+*.edf
+*.bdf
+*.vhdr
+*.vmrk
+*.eeg
+*.npy
+*.npz
+*.pkl
+*.pickle
+.env
+.env.*
+.ipynb_checkpoints/
+__pycache__/
+.pytest_cache/
+.venv/
+venv/
+audit.json
+environment-verified.txt
