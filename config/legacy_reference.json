@@ -1,0 +1,1286 @@
+{
+  "purpose": "Historical rounded benchmarks only. Never used to generate estimates, figures or statistical decisions.",
+  "records": [
+    {
+      "table": "spectral_inference",
+      "where": {
+        "policy": "primary",
+        "design": "separate_pair",
+        "metric": "legacy_abs_log",
+        "baseline": "A",
+        "band": "Theta",
+        "roi": "F"
+      },
+      "column": "hedges_g",
+      "reported": -0.432,
+      "rounding_decimals": 3,
+      "source": "Submitted spectral table / legacy Tasks 4A/4B"
+    },
+    {
+      "table": "spectral_inference",
+      "where": {
+        "policy": "primary",
+        "design": "separate_pair",
+        "metric": "legacy_abs_log",
+        "baseline": "A",
+        "band": "Theta",
+        "roi": "F"
+      },
+      "column": "p_exact",
+      "reported": 0.394,
+      "rounding_decimals": 3,
+      "source": "Submitted spectral table / legacy Tasks 4A/4B"
+    },
+    {
+      "table": "spectral_inference",
+      "where": {
+        "policy": "primary",
+        "design": "separate_pair",
+        "metric": "legacy_abs_log",
+        "baseline": "A",
+        "band": "Theta",
+        "roi": "CT"
+      },
+      "column": "hedges_g",
+      "reported": -0.609,
+      "rounding_decimals": 3,
+      "source": "Submitted spectral table / legacy Tasks 4A/4B"
+    },
+    {
+      "table": "spectral_inference",
+      "where": {
+        "policy": "primary",
+        "design": "separate_pair",
+        "metric": "legacy_abs_log",
+        "baseline": "A",
+        "band": "Theta",
+        "roi": "CT"
+      },
+      "column": "p_exact",
+      "reported": 0.244,
+      "rounding_decimals": 3,
+      "source": "Submitted spectral table / legacy Tasks 4A/4B"
+    },
+    {
+      "table": "spectral_inference",
+      "where": {
+        "policy": "primary",
+        "design": "separate_pair",
+        "metric": "legacy_abs_log",
+        "baseline": "A",
+        "band": "Theta",
+        "roi": "P"
+      },
+      "column": "hedges_g",
+      "reported": -0.272,
+      "rounding_decimals": 3,
+      "source": "Submitted spectral table / legacy Tasks 4A/4B"
+    },
+    {
+      "table": "spectral_inference",
+      "where": {
+        "policy": "primary",
+        "design": "separate_pair",
+        "metric": "legacy_abs_log",
+        "baseline": "A",
+        "band": "Theta",
+        "roi": "P"
+      },
+      "column": "p_exact",
+      "reported": 0.59,
+      "rounding_decimals": 3,
+      "source": "Submitted spectral table / legacy Tasks 4A/4B"
+    },
+    {
+      "table": "spectral_inference",
+      "where": {
+        "policy": "primary",
+        "design": "separate_pair",
+        "metric": "legacy_abs_log",
+        "baseline": "A",
+        "band": "Alpha",
+        "roi": "F"
+      },
+      "column": "hedges_g",
+      "reported": 0.397,
+      "rounding_decimals": 3,
+      "source": "Submitted spectral table / legacy Tasks 4A/4B"
+    },
+    {
+      "table": "spectral_inference",
+      "where": {
+        "policy": "primary",
+        "design": "separate_pair",
+        "metric": "legacy_abs_log",
+        "baseline": "A",
+        "band": "Alpha",
+        "roi": "F"
+      },
+      "column": "p_exact",
+      "reported": 0.431,
+      "rounding_decimals": 3,
+      "source": "Submitted spectral table / legacy Tasks 4A/4B"
+    },
+    {
+      "table": "spectral_inference",
+      "where": {
+        "policy": "primary",
+        "design": "separate_pair",
+        "metric": "legacy_abs_log",
+        "baseline": "A",
+        "band": "Alpha",
+        "roi": "CT"
+      },
+      "column": "hedges_g",
+      "reported": -0.226,
+      "rounding_decimals": 3,
+      "source": "Submitted spectral table / legacy Tasks 4A/4B"
+    },
+    {
+      "table": "spectral_inference",
+      "where": {
+        "policy": "primary",
+        "design": "separate_pair",
+        "metric": "legacy_abs_log",
+        "baseline": "A",
+        "band": "Alpha",
+        "roi": "CT"
+      },
+      "column": "p_exact",
+      "reported": 0.65,
+      "rounding_decimals": 3,
+      "source": "Submitted spectral table / legacy Tasks 4A/4B"
+    },
+    {
+      "table": "spectral_inference",
+      "where": {
+        "policy": "primary",
+        "design": "separate_pair",
+        "metric": "legacy_abs_log",
+        "baseline": "A",
+        "band": "Alpha",
+        "roi": "P"
+      },
+      "column": "hedges_g",
+      "reported": 0.609,
+      "rounding_decimals": 3,
+      "source": "Submitted spectral table / legacy Tasks 4A/4B"
+    },
+    {
+      "table": "spectral_inference",
+      "where": {
+        "policy": "primary",
+        "design": "separate_pair",
+        "metric": "legacy_abs_log",
+        "baseline": "A",
+        "band": "Alpha",
+        "roi": "P"
+      },
+      "column": "p_exact",
+      "reported": 0.237,
+      "rounding_decimals": 3,
+      "source": "Submitted spectral table / legacy Tasks 4A/4B"
+    },
+    {
+      "table": "spectral_inference",
+      "where": {
+        "policy": "primary",
+        "design": "separate_pair",
+        "metric": "legacy_abs_log",
+        "baseline": "A",
+        "band": "Beta",
+        "roi": "F"
+      },
+      "column": "hedges_g",
+      "reported": -0.175,
+      "rounding_decimals": 3,
+      "source": "Submitted spectral table / legacy Tasks 4A/4B"
+    },
+    {
+      "table": "spectral_inference",
+      "where": {
+        "policy": "primary",
+        "design": "separate_pair",
+        "metric": "legacy_abs_log",
+        "baseline": "A",
+        "band": "Beta",
+        "roi": "F"
+      },
+      "column": "p_exact",
+      "reported": 0.761,
+      "rounding_decimals": 3,
+      "source": "Submitted spectral table / legacy Tasks 4A/4B"
+    },
+    {
+      "table": "spectral_inference",
+      "where": {
+        "policy": "primary",
+        "design": "separate_pair",
+        "metric": "legacy_abs_log",
+        "baseline": "A",
+        "band": "Beta",
+        "roi": "CT"
+      },
+      "column": "hedges_g",
+      "reported": 0.784,
+      "rounding_decimals": 3,
+      "source": "Submitted spectral table / legacy Tasks 4A/4B"
+    },
+    {
+      "table": "spectral_inference",
+      "where": {
+        "policy": "primary",
+        "design": "separate_pair",
+        "metric": "legacy_abs_log",
+        "baseline": "A",
+        "band": "Beta",
+        "roi": "CT"
+      },
+      "column": "p_exact",
+      "reported": 0.132,
+      "rounding_decimals": 3,
+      "source": "Submitted spectral table / legacy Tasks 4A/4B"
+    },
+    {
+      "table": "spectral_inference",
+      "where": {
+        "policy": "primary",
+        "design": "separate_pair",
+        "metric": "legacy_abs_log",
+        "baseline": "A",
+        "band": "Beta",
+        "roi": "P"
+      },
+      "column": "hedges_g",
+      "reported": 0.479,
+      "rounding_decimals": 3,
+      "source": "Submitted spectral table / legacy Tasks 4A/4B"
+    },
+    {
+      "table": "spectral_inference",
+      "where": {
+        "policy": "primary",
+        "design": "separate_pair",
+        "metric": "legacy_abs_log",
+        "baseline": "A",
+        "band": "Beta",
+        "roi": "P"
+      },
+      "column": "p_exact",
+      "reported": 0.339,
+      "rounding_decimals": 3,
+      "source": "Submitted spectral table / legacy Tasks 4A/4B"
+    },
+    {
+      "table": "spectral_inference",
+      "where": {
+        "policy": "primary",
+        "design": "separate_pair",
+        "metric": "legacy_abs_log",
+        "baseline": "B",
+        "band": "Theta",
+        "roi": "F"
+      },
+      "column": "hedges_g",
+      "reported": 0.385,
+      "rounding_decimals": 3,
+      "source": "Submitted spectral table / legacy Tasks 4A/4B"
+    },
+    {
+      "table": "spectral_inference",
+      "where": {
+        "policy": "primary",
+        "design": "separate_pair",
+        "metric": "legacy_abs_log",
+        "baseline": "B",
+        "band": "Theta",
+        "roi": "F"
+      },
+      "column": "p_exact",
+      "reported": 0.446,
+      "rounding_decimals": 3,
+      "source": "Submitted spectral table / legacy Tasks 4A/4B"
+    },
+    {
+      "table": "spectral_inference",
+      "where": {
+        "policy": "primary",
+        "design": "separate_pair",
+        "metric": "legacy_abs_log",
+        "baseline": "B",
+        "band": "Theta",
+        "roi": "CT"
+      },
+      "column": "hedges_g",
+      "reported": 0.429,
+      "rounding_decimals": 3,
+      "source": "Submitted spectral table / legacy Tasks 4A/4B"
+    },
+    {
+      "table": "spectral_inference",
+      "where": {
+        "policy": "primary",
+        "design": "separate_pair",
+        "metric": "legacy_abs_log",
+        "baseline": "B",
+        "band": "Theta",
+        "roi": "CT"
+      },
+      "column": "p_exact",
+      "reported": 0.424,
+      "rounding_decimals": 3,
+      "source": "Submitted spectral table / legacy Tasks 4A/4B"
+    },
+    {
+      "table": "spectral_inference",
+      "where": {
+        "policy": "primary",
+        "design": "separate_pair",
+        "metric": "legacy_abs_log",
+        "baseline": "B",
+        "band": "Theta",
+        "roi": "P"
+      },
+      "column": "hedges_g",
+      "reported": 0.366,
+      "rounding_decimals": 3,
+      "source": "Submitted spectral table / legacy Tasks 4A/4B"
+    },
+    {
+      "table": "spectral_inference",
+      "where": {
+        "policy": "primary",
+        "design": "separate_pair",
+        "metric": "legacy_abs_log",
+        "baseline": "B",
+        "band": "Theta",
+        "roi": "P"
+      },
+      "column": "p_exact",
+      "reported": 0.458,
+      "rounding_decimals": 3,
+      "source": "Submitted spectral table / legacy Tasks 4A/4B"
+    },
+    {
+      "table": "spectral_inference",
+      "where": {
+        "policy": "primary",
+        "design": "separate_pair",
+        "metric": "legacy_abs_log",
+        "baseline": "B",
+        "band": "Alpha",
+        "roi": "F"
+      },
+      "column": "hedges_g",
+      "reported": 0.578,
+      "rounding_decimals": 3,
+      "source": "Submitted spectral table / legacy Tasks 4A/4B"
+    },
+    {
+      "table": "spectral_inference",
+      "where": {
+        "policy": "primary",
+        "design": "separate_pair",
+        "metric": "legacy_abs_log",
+        "baseline": "B",
+        "band": "Alpha",
+        "roi": "F"
+      },
+      "column": "p_exact",
+      "reported": 0.254,
+      "rounding_decimals": 3,
+      "source": "Submitted spectral table / legacy Tasks 4A/4B"
+    },
+    {
+      "table": "spectral_inference",
+      "where": {
+        "policy": "primary",
+        "design": "separate_pair",
+        "metric": "legacy_abs_log",
+        "baseline": "B",
+        "band": "Alpha",
+        "roi": "CT"
+      },
+      "column": "hedges_g",
+      "reported": 0.546,
+      "rounding_decimals": 3,
+      "source": "Submitted spectral table / legacy Tasks 4A/4B"
+    },
+    {
+      "table": "spectral_inference",
+      "where": {
+        "policy": "primary",
+        "design": "separate_pair",
+        "metric": "legacy_abs_log",
+        "baseline": "B",
+        "band": "Alpha",
+        "roi": "CT"
+      },
+      "column": "p_exact",
+      "reported": 0.275,
+      "rounding_decimals": 3,
+      "source": "Submitted spectral table / legacy Tasks 4A/4B"
+    },
+    {
+      "table": "spectral_inference",
+      "where": {
+        "policy": "primary",
+        "design": "separate_pair",
+        "metric": "legacy_abs_log",
+        "baseline": "B",
+        "band": "Alpha",
+        "roi": "P"
+      },
+      "column": "hedges_g",
+      "reported": 0.39,
+      "rounding_decimals": 3,
+      "source": "Submitted spectral table / legacy Tasks 4A/4B"
+    },
+    {
+      "table": "spectral_inference",
+      "where": {
+        "policy": "primary",
+        "design": "separate_pair",
+        "metric": "legacy_abs_log",
+        "baseline": "B",
+        "band": "Alpha",
+        "roi": "P"
+      },
+      "column": "p_exact",
+      "reported": 0.431,
+      "rounding_decimals": 3,
+      "source": "Submitted spectral table / legacy Tasks 4A/4B"
+    },
+    {
+      "table": "spectral_inference",
+      "where": {
+        "policy": "primary",
+        "design": "separate_pair",
+        "metric": "legacy_abs_log",
+        "baseline": "B",
+        "band": "Beta",
+        "roi": "F"
+      },
+      "column": "hedges_g",
+      "reported": 0.023,
+      "rounding_decimals": 3,
+      "source": "Submitted spectral table / legacy Tasks 4A/4B"
+    },
+    {
+      "table": "spectral_inference",
+      "where": {
+        "policy": "primary",
+        "design": "separate_pair",
+        "metric": "legacy_abs_log",
+        "baseline": "B",
+        "band": "Beta",
+        "roi": "F"
+      },
+      "column": "p_exact",
+      "reported": 0.959,
+      "rounding_decimals": 3,
+      "source": "Submitted spectral table / legacy Tasks 4A/4B"
+    },
+    {
+      "table": "spectral_inference",
+      "where": {
+        "policy": "primary",
+        "design": "separate_pair",
+        "metric": "legacy_abs_log",
+        "baseline": "B",
+        "band": "Beta",
+        "roi": "CT"
+      },
+      "column": "hedges_g",
+      "reported": 0.857,
+      "rounding_decimals": 3,
+      "source": "Submitted spectral table / legacy Tasks 4A/4B"
+    },
+    {
+      "table": "spectral_inference",
+      "where": {
+        "policy": "primary",
+        "design": "separate_pair",
+        "metric": "legacy_abs_log",
+        "baseline": "B",
+        "band": "Beta",
+        "roi": "CT"
+      },
+      "column": "p_exact",
+      "reported": 0.102,
+      "rounding_decimals": 3,
+      "source": "Submitted spectral table / legacy Tasks 4A/4B"
+    },
+    {
+      "table": "spectral_inference",
+      "where": {
+        "policy": "primary",
+        "design": "separate_pair",
+        "metric": "legacy_abs_log",
+        "baseline": "B",
+        "band": "Beta",
+        "roi": "P"
+      },
+      "column": "hedges_g",
+      "reported": 0.561,
+      "rounding_decimals": 3,
+      "source": "Submitted spectral table / legacy Tasks 4A/4B"
+    },
+    {
+      "table": "spectral_inference",
+      "where": {
+        "policy": "primary",
+        "design": "separate_pair",
+        "metric": "legacy_abs_log",
+        "baseline": "B",
+        "band": "Beta",
+        "roi": "P"
+      },
+      "column": "p_exact",
+      "reported": 0.265,
+      "rounding_decimals": 3,
+      "source": "Submitted spectral table / legacy Tasks 4A/4B"
+    },
+    {
+      "table": "connectivity_inference",
+      "where": {
+        "policy": "primary",
+        "scenario": "2s_9ep_2Hz",
+        "baseline": "A",
+        "band": "Theta",
+        "feature_type": "global",
+        "feature": "Global"
+      },
+      "column": "difference",
+      "reported": 0.004606,
+      "rounding_decimals": 6,
+      "source": "Submitted fixed-nine global connectivity table"
+    },
+    {
+      "table": "connectivity_inference",
+      "where": {
+        "policy": "primary",
+        "scenario": "2s_9ep_2Hz",
+        "baseline": "A",
+        "band": "Theta",
+        "feature_type": "global",
+        "feature": "Global"
+      },
+      "column": "hedges_g",
+      "reported": 0.094,
+      "rounding_decimals": 3,
+      "source": "Submitted fixed-nine global connectivity table"
+    },
+    {
+      "table": "connectivity_inference",
+      "where": {
+        "policy": "primary",
+        "scenario": "2s_9ep_2Hz",
+        "baseline": "A",
+        "band": "Theta",
+        "feature_type": "global",
+        "feature": "Global"
+      },
+      "column": "p_exact",
+      "reported": 0.856,
+      "rounding_decimals": 3,
+      "source": "Submitted fixed-nine global connectivity table"
+    },
+    {
+      "table": "connectivity_inference",
+      "where": {
+        "policy": "primary",
+        "scenario": "2s_9ep_2Hz",
+        "baseline": "A",
+        "band": "Theta",
+        "feature_type": "global",
+        "feature": "Global"
+      },
+      "column": "q_family",
+      "reported": 0.856,
+      "rounding_decimals": 3,
+      "source": "Submitted fixed-nine global connectivity table"
+    },
+    {
+      "table": "connectivity_inference",
+      "where": {
+        "policy": "primary",
+        "scenario": "2s_9ep_2Hz",
+        "baseline": "A",
+        "band": "Alpha",
+        "feature_type": "global",
+        "feature": "Global"
+      },
+      "column": "difference",
+      "reported": 0.009926,
+      "rounding_decimals": 6,
+      "source": "Submitted fixed-nine global connectivity table"
+    },
+    {
+      "table": "connectivity_inference",
+      "where": {
+        "policy": "primary",
+        "scenario": "2s_9ep_2Hz",
+        "baseline": "A",
+        "band": "Alpha",
+        "feature_type": "global",
+        "feature": "Global"
+      },
+      "column": "hedges_g",
+      "reported": 0.174,
+      "rounding_decimals": 3,
+      "source": "Submitted fixed-nine global connectivity table"
+    },
+    {
+      "table": "connectivity_inference",
+      "where": {
+        "policy": "primary",
+        "scenario": "2s_9ep_2Hz",
+        "baseline": "A",
+        "band": "Alpha",
+        "feature_type": "global",
+        "feature": "Global"
+      },
+      "column": "p_exact",
+      "reported": 0.731,
+      "rounding_decimals": 3,
+      "source": "Submitted fixed-nine global connectivity table"
+    },
+    {
+      "table": "connectivity_inference",
+      "where": {
+        "policy": "primary",
+        "scenario": "2s_9ep_2Hz",
+        "baseline": "A",
+        "band": "Alpha",
+        "feature_type": "global",
+        "feature": "Global"
+      },
+      "column": "q_family",
+      "reported": 0.856,
+      "rounding_decimals": 3,
+      "source": "Submitted fixed-nine global connectivity table"
+    },
+    {
+      "table": "connectivity_inference",
+      "where": {
+        "policy": "primary",
+        "scenario": "2s_9ep_2Hz",
+        "baseline": "A",
+        "band": "Beta",
+        "feature_type": "global",
+        "feature": "Global"
+      },
+      "column": "difference",
+      "reported": -0.017985,
+      "rounding_decimals": 6,
+      "source": "Submitted fixed-nine global connectivity table"
+    },
+    {
+      "table": "connectivity_inference",
+      "where": {
+        "policy": "primary",
+        "scenario": "2s_9ep_2Hz",
+        "baseline": "A",
+        "band": "Beta",
+        "feature_type": "global",
+        "feature": "Global"
+      },
+      "column": "hedges_g",
+      "reported": -0.636,
+      "rounding_decimals": 3,
+      "source": "Submitted fixed-nine global connectivity table"
+    },
+    {
+      "table": "connectivity_inference",
+      "where": {
+        "policy": "primary",
+        "scenario": "2s_9ep_2Hz",
+        "baseline": "A",
+        "band": "Beta",
+        "feature_type": "global",
+        "feature": "Global"
+      },
+      "column": "p_exact",
+      "reported": 0.209,
+      "rounding_decimals": 3,
+      "source": "Submitted fixed-nine global connectivity table"
+    },
+    {
+      "table": "connectivity_inference",
+      "where": {
+        "policy": "primary",
+        "scenario": "2s_9ep_2Hz",
+        "baseline": "A",
+        "band": "Beta",
+        "feature_type": "global",
+        "feature": "Global"
+      },
+      "column": "q_family",
+      "reported": 0.627,
+      "rounding_decimals": 3,
+      "source": "Submitted fixed-nine global connectivity table"
+    },
+    {
+      "table": "connectivity_inference",
+      "where": {
+        "policy": "primary",
+        "scenario": "2s_9ep_2Hz",
+        "baseline": "B",
+        "band": "Theta",
+        "feature_type": "global",
+        "feature": "Global"
+      },
+      "column": "difference",
+      "reported": -0.002689,
+      "rounding_decimals": 6,
+      "source": "Submitted fixed-nine global connectivity table"
+    },
+    {
+      "table": "connectivity_inference",
+      "where": {
+        "policy": "primary",
+        "scenario": "2s_9ep_2Hz",
+        "baseline": "B",
+        "band": "Theta",
+        "feature_type": "global",
+        "feature": "Global"
+      },
+      "column": "hedges_g",
+      "reported": -0.036,
+      "rounding_decimals": 3,
+      "source": "Submitted fixed-nine global connectivity table"
+    },
+    {
+      "table": "connectivity_inference",
+      "where": {
+        "policy": "primary",
+        "scenario": "2s_9ep_2Hz",
+        "baseline": "B",
+        "band": "Theta",
+        "feature_type": "global",
+        "feature": "Global"
+      },
+      "column": "p_exact",
+      "reported": 0.941,
+      "rounding_decimals": 3,
+      "source": "Submitted fixed-nine global connectivity table"
+    },
+    {
+      "table": "connectivity_inference",
+      "where": {
+        "policy": "primary",
+        "scenario": "2s_9ep_2Hz",
+        "baseline": "B",
+        "band": "Theta",
+        "feature_type": "global",
+        "feature": "Global"
+      },
+      "column": "q_family",
+      "reported": 0.941,
+      "rounding_decimals": 3,
+      "source": "Submitted fixed-nine global connectivity table"
+    },
+    {
+      "table": "connectivity_inference",
+      "where": {
+        "policy": "primary",
+        "scenario": "2s_9ep_2Hz",
+        "baseline": "B",
+        "band": "Alpha",
+        "feature_type": "global",
+        "feature": "Global"
+      },
+      "column": "difference",
+      "reported": -0.055838,
+      "rounding_decimals": 6,
+      "source": "Submitted fixed-nine global connectivity table"
+    },
+    {
+      "table": "connectivity_inference",
+      "where": {
+        "policy": "primary",
+        "scenario": "2s_9ep_2Hz",
+        "baseline": "B",
+        "band": "Alpha",
+        "feature_type": "global",
+        "feature": "Global"
+      },
+      "column": "hedges_g",
+      "reported": -0.482,
+      "rounding_decimals": 3,
+      "source": "Submitted fixed-nine global connectivity table"
+    },
+    {
+      "table": "connectivity_inference",
+      "where": {
+        "policy": "primary",
+        "scenario": "2s_9ep_2Hz",
+        "baseline": "B",
+        "band": "Alpha",
+        "feature_type": "global",
+        "feature": "Global"
+      },
+      "column": "p_exact",
+      "reported": 0.344,
+      "rounding_decimals": 3,
+      "source": "Submitted fixed-nine global connectivity table"
+    },
+    {
+      "table": "connectivity_inference",
+      "where": {
+        "policy": "primary",
+        "scenario": "2s_9ep_2Hz",
+        "baseline": "B",
+        "band": "Alpha",
+        "feature_type": "global",
+        "feature": "Global"
+      },
+      "column": "q_family",
+      "reported": 0.718,
+      "rounding_decimals": 3,
+      "source": "Submitted fixed-nine global connectivity table"
+    },
+    {
+      "table": "connectivity_inference",
+      "where": {
+        "policy": "primary",
+        "scenario": "2s_9ep_2Hz",
+        "baseline": "B",
+        "band": "Beta",
+        "feature_type": "global",
+        "feature": "Global"
+      },
+      "column": "difference",
+      "reported": -0.009119,
+      "rounding_decimals": 6,
+      "source": "Submitted fixed-nine global connectivity table"
+    },
+    {
+      "table": "connectivity_inference",
+      "where": {
+        "policy": "primary",
+        "scenario": "2s_9ep_2Hz",
+        "baseline": "B",
+        "band": "Beta",
+        "feature_type": "global",
+        "feature": "Global"
+      },
+      "column": "hedges_g",
+      "reported": -0.352,
+      "rounding_decimals": 3,
+      "source": "Submitted fixed-nine global connectivity table"
+    },
+    {
+      "table": "connectivity_inference",
+      "where": {
+        "policy": "primary",
+        "scenario": "2s_9ep_2Hz",
+        "baseline": "B",
+        "band": "Beta",
+        "feature_type": "global",
+        "feature": "Global"
+      },
+      "column": "p_exact",
+      "reported": 0.479,
+      "rounding_decimals": 3,
+      "source": "Submitted fixed-nine global connectivity table"
+    },
+    {
+      "table": "connectivity_inference",
+      "where": {
+        "policy": "primary",
+        "scenario": "2s_9ep_2Hz",
+        "baseline": "B",
+        "band": "Beta",
+        "feature_type": "global",
+        "feature": "Global"
+      },
+      "column": "q_family",
+      "reported": 0.718,
+      "rounding_decimals": 3,
+      "source": "Submitted fixed-nine global connectivity table"
+    },
+    {
+      "table": "connectivity_inference",
+      "where": {
+        "policy": "primary",
+        "scenario": "2s_9ep_2Hz",
+        "baseline": "A",
+        "band": "Beta",
+        "feature_type": "net_strength",
+        "feature": "F"
+      },
+      "column": "hedges_g",
+      "reported": -0.49,
+      "rounding_decimals": 3,
+      "source": "Submitted selected beta topology table"
+    },
+    {
+      "table": "connectivity_inference",
+      "where": {
+        "policy": "primary",
+        "scenario": "2s_9ep_2Hz",
+        "baseline": "B",
+        "band": "Beta",
+        "feature_type": "net_strength",
+        "feature": "F"
+      },
+      "column": "hedges_g",
+      "reported": -0.577,
+      "rounding_decimals": 3,
+      "source": "Submitted selected beta topology table"
+    },
+    {
+      "table": "connectivity_inference",
+      "where": {
+        "policy": "primary",
+        "scenario": "2s_9ep_2Hz",
+        "baseline": "A",
+        "band": "Beta",
+        "feature_type": "net_strength",
+        "feature": "CT"
+      },
+      "column": "hedges_g",
+      "reported": -0.731,
+      "rounding_decimals": 3,
+      "source": "Submitted selected beta topology table"
+    },
+    {
+      "table": "connectivity_inference",
+      "where": {
+        "policy": "primary",
+        "scenario": "2s_9ep_2Hz",
+        "baseline": "B",
+        "band": "Beta",
+        "feature_type": "net_strength",
+        "feature": "CT"
+      },
+      "column": "hedges_g",
+      "reported": 0.113,
+      "rounding_decimals": 3,
+      "source": "Submitted selected beta topology table"
+    },
+    {
+      "table": "connectivity_inference",
+      "where": {
+        "policy": "primary",
+        "scenario": "2s_9ep_2Hz",
+        "baseline": "A",
+        "band": "Beta",
+        "feature_type": "net_strength",
+        "feature": "P"
+      },
+      "column": "hedges_g",
+      "reported": -0.577,
+      "rounding_decimals": 3,
+      "source": "Submitted selected beta topology table"
+    },
+    {
+      "table": "connectivity_inference",
+      "where": {
+        "policy": "primary",
+        "scenario": "2s_9ep_2Hz",
+        "baseline": "B",
+        "band": "Beta",
+        "feature_type": "net_strength",
+        "feature": "P"
+      },
+      "column": "hedges_g",
+      "reported": -0.363,
+      "rounding_decimals": 3,
+      "source": "Submitted selected beta topology table"
+    },
+    {
+      "table": "legacy_within_pairwise",
+      "where": {
+        "band": "Theta",
+        "roi": "F",
+        "phase_a": "T1_V1",
+        "phase_b": "T1_V4"
+      },
+      "column": "dz",
+      "reported": 1.366,
+      "rounding_decimals": 3,
+      "source": "Submitted historical Hamming/half-open endpoint table"
+    },
+    {
+      "table": "legacy_within_pairwise",
+      "where": {
+        "band": "Theta",
+        "roi": "F",
+        "phase_a": "T1_V1",
+        "phase_b": "T1_V4"
+      },
+      "column": "difference",
+      "reported": 0.0432,
+      "rounding_decimals": 4,
+      "source": "Submitted historical Hamming/half-open endpoint table"
+    },
+    {
+      "table": "legacy_within_pairwise",
+      "where": {
+        "band": "Theta",
+        "roi": "F",
+        "phase_a": "T1_V1",
+        "phase_b": "T1_V4"
+      },
+      "column": "p_exact",
+      "reported": 0.007812,
+      "rounding_decimals": 6,
+      "source": "Submitted historical Hamming/half-open endpoint table"
+    },
+    {
+      "table": "legacy_within_pairwise",
+      "where": {
+        "band": "Theta",
+        "roi": "F",
+        "phase_a": "T1_V1",
+        "phase_b": "T1_V4"
+      },
+      "column": "q_6_within_feature",
+      "reported": 0.046875,
+      "rounding_decimals": 6,
+      "source": "Submitted historical Hamming/half-open endpoint table"
+    },
+    {
+      "table": "legacy_within_pairwise",
+      "where": {
+        "band": "Theta",
+        "roi": "P",
+        "phase_a": "T1_V1",
+        "phase_b": "T1_V4"
+      },
+      "column": "dz",
+      "reported": 1.585,
+      "rounding_decimals": 3,
+      "source": "Submitted historical Hamming/half-open endpoint table"
+    },
+    {
+      "table": "legacy_within_pairwise",
+      "where": {
+        "band": "Theta",
+        "roi": "P",
+        "phase_a": "T1_V1",
+        "phase_b": "T1_V4"
+      },
+      "column": "difference",
+      "reported": 0.0356,
+      "rounding_decimals": 4,
+      "source": "Submitted historical Hamming/half-open endpoint table"
+    },
+    {
+      "table": "legacy_within_pairwise",
+      "where": {
+        "band": "Theta",
+        "roi": "P",
+        "phase_a": "T1_V1",
+        "phase_b": "T1_V4"
+      },
+      "column": "p_exact",
+      "reported": 0.007812,
+      "rounding_decimals": 6,
+      "source": "Submitted historical Hamming/half-open endpoint table"
+    },
+    {
+      "table": "legacy_within_pairwise",
+      "where": {
+        "band": "Theta",
+        "roi": "P",
+        "phase_a": "T1_V1",
+        "phase_b": "T1_V4"
+      },
+      "column": "q_6_within_feature",
+      "reported": 0.046875,
+      "rounding_decimals": 6,
+      "source": "Submitted historical Hamming/half-open endpoint table"
+    },
+    {
+      "table": "legacy_within_omnibus",
+      "where": {
+        "band": "Theta",
+        "roi": "F"
+      },
+      "column": "friedman_chi2",
+      "reported": 8.85,
+      "rounding_decimals": 2,
+      "source": "Submitted selected historical omnibus values"
+    },
+    {
+      "table": "legacy_within_omnibus",
+      "where": {
+        "band": "Theta",
+        "roi": "F"
+      },
+      "column": "p_raw",
+      "reported": 0.0314,
+      "rounding_decimals": 4,
+      "source": "Submitted selected historical omnibus values"
+    },
+    {
+      "table": "legacy_within_omnibus",
+      "where": {
+        "band": "Theta",
+        "roi": "F"
+      },
+      "column": "q_9",
+      "reported": 0.151,
+      "rounding_decimals": 4,
+      "source": "Submitted selected historical omnibus values"
+    },
+    {
+      "table": "legacy_within_omnibus",
+      "where": {
+        "band": "Theta",
+        "roi": "F"
+      },
+      "column": "kendall_w",
+      "reported": 0.3688,
+      "rounding_decimals": 4,
+      "source": "Submitted selected historical omnibus values"
+    },
+    {
+      "table": "legacy_within_omnibus",
+      "where": {
+        "band": "Theta",
+        "roi": "P"
+      },
+      "column": "friedman_chi2",
+      "reported": 8.55,
+      "rounding_decimals": 2,
+      "source": "Submitted selected historical omnibus values"
+    },
+    {
+      "table": "legacy_within_omnibus",
+      "where": {
+        "band": "Theta",
+        "roi": "P"
+      },
+      "column": "p_raw",
+      "reported": 0.0359,
+      "rounding_decimals": 4,
+      "source": "Submitted selected historical omnibus values"
+    },
+    {
+      "table": "legacy_within_omnibus",
+      "where": {
+        "band": "Theta",
+        "roi": "P"
+      },
+      "column": "q_9",
+      "reported": 0.151,
+      "rounding_decimals": 4,
+      "source": "Submitted selected historical omnibus values"
+    },
+    {
+      "table": "legacy_within_omnibus",
+      "where": {
+        "band": "Theta",
+        "roi": "P"
+      },
+      "column": "kendall_w",
+      "reported": 0.3563,
+      "rounding_decimals": 4,
+      "source": "Submitted selected historical omnibus values"
+    },
+    {
+      "table": "legacy_within_omnibus",
+      "where": {
+        "band": "Beta",
+        "roi": "P"
+      },
+      "column": "friedman_chi2",
+      "reported": 7.8,
+      "rounding_decimals": 2,
+      "source": "Submitted selected historical omnibus values"
+    },
+    {
+      "table": "legacy_within_omnibus",
+      "where": {
+        "band": "Beta",
+        "roi": "P"
+      },
+      "column": "p_raw",
+      "reported": 0.0503,
+      "rounding_decimals": 4,
+      "source": "Submitted selected historical omnibus values"
+    },
+    {
+      "table": "legacy_within_omnibus",
+      "where": {
+        "band": "Beta",
+        "roi": "P"
+      },
+      "column": "q_9",
+      "reported": 0.151,
+      "rounding_decimals": 4,
+      "source": "Submitted selected historical omnibus values"
+    },
+    {
+      "table": "legacy_within_omnibus",
+      "where": {
+        "band": "Beta",
+        "roi": "P"
+      },
+      "column": "kendall_w",
+      "reported": 0.325,
+      "rounding_decimals": 4,
+      "source": "Submitted selected historical omnibus values"
+    },
+    {
+      "table": "baseline_inference",
+      "where": {
+        "policy": "primary",
+        "metric": "legacy_alpha_1_45"
+      },
+      "column": "mean_A",
+      "reported": 0.125,
+      "rounding_decimals": 3,
+      "source": "Submitted historical baseline validation"
+    },
+    {
+      "table": "baseline_inference",
+      "where": {
+        "policy": "primary",
+        "metric": "legacy_alpha_1_45"
+      },
+      "column": "mean_B",
+      "reported": 0.433,
+      "rounding_decimals": 3,
+      "source": "Submitted historical baseline validation"
+    },
+    {
+      "table": "baseline_inference",
+      "where": {
+        "policy": "primary",
+        "metric": "legacy_alpha_1_45"
+      },
+      "column": "difference",
+      "reported": 0.308,
+      "rounding_decimals": 3,
+      "source": "Submitted historical baseline validation"
+    },
+    {
+      "table": "baseline_inference",
+      "where": {
+        "policy": "primary",
+        "metric": "legacy_alpha_1_45"
+      },
+      "column": "dz",
+      "reported": 1.6,
+      "rounding_decimals": 2,
+      "source": "Submitted historical baseline validation"
+    },
+    {
+      "table": "baseline_inference",
+      "where": {
+        "policy": "primary",
+        "metric": "legacy_alpha_1_45"
+      },
+      "column": "wilcoxon_p",
+      "reported": 6.1e-05,
+      "rounding_decimals": 6,
+      "source": "Submitted historical baseline validation"
+    }
+  ]
+}

@@ -1,0 +1,137 @@
+{
+  "sampling_hz": 256,
+  "n_expected": {
+    "Active": 8,
+    "Passive": 7
+  },
+  "filter": {
+    "l_freq": 1.0,
+    "h_freq": 45.0,
+    "l_trans_bandwidth": 1.0,
+    "h_trans_bandwidth": 11.25,
+    "method": "fir",
+    "phase": "zero",
+    "fir_window": "hamming",
+    "fir_design": "firwin",
+    "pad": "reflect_limited",
+    "filter_length": "auto"
+  },
+  "spectral": {
+    "window": "hann",
+    "seconds": 2,
+    "cap_seconds": 30,
+    "max_epochs": 15
+  },
+  "bands": {
+    "Theta": [
+      4,
+      8
+    ],
+    "Alpha": [
+      8,
+      13
+    ],
+    "Beta": [
+      13,
+      30
+    ]
+  },
+  "channels": [
+    "AF3",
+    "F7",
+    "F3",
+    "FC5",
+    "T7",
+    "P7",
+    "O1",
+    "O2",
+    "P8",
+    "T8",
+    "FC6",
+    "F4",
+    "F8",
+    "AF4"
+  ],
+  "rois": {
+    "F": [
+      "AF3",
+      "F7",
+      "F3",
+      "F4",
+      "F8",
+      "AF4"
+    ],
+    "CT": [
+      "FC5",
+      "T7",
+      "T8",
+      "FC6"
+    ],
+    "P": [
+      "P7",
+      "O1",
+      "O2",
+      "P8"
+    ]
+  },
+  "artifact": {
+    "primary_abs_uv": 250,
+    "primary_ptp_uv": 500,
+    "strict_abs_uv": [
+      150,
+      100
+    ],
+    "proxy_robust_z": 3.0,
+    "ica_max_training_epochs": 60,
+    "ica_max_iter": 1000,
+    "ica_seed": 20260913,
+    "ica_ocular_frontal_fraction": 0.5,
+    "ica_ocular_slow_fraction": 0.45,
+    "ica_muscle_lateral_fraction": 0.6,
+    "ica_muscle_high_fraction": 0.3,
+    "notch_frequency_hz": 50.0,
+    "notch_width_hz": 1.0,
+    "notch_transition_hz": 1.0
+  },
+  "connectivity": {
+    "estimator": "wpli2_debiased",
+    "mode": "multitaper",
+    "primary_seconds": 2,
+    "primary_n": 9,
+    "primary_bandwidth": 2.0,
+    "mt_adaptive": false,
+    "mt_low_bias": true,
+    "faverage": true,
+    "seconds_grid": [
+      2,
+      3,
+      4
+    ],
+    "n_grid": [
+      6,
+      9,
+      10,
+      15
+    ],
+    "bandwidth_grid": [
+      1.0,
+      2.0,
+      4.0
+    ]
+  },
+  "within_active": {
+    "phase_codes": [
+      "T1_V1",
+      "T1_V2",
+      "T1_V3",
+      "T1_V4"
+    ],
+    "n_epochs": 9
+  },
+  "bootstrap": {
+    "replicates": 10000,
+    "seed": 20260913,
+    "confidence": 0.95
+  },
+  "marker_matching_tolerance_samples": 3.0
+}

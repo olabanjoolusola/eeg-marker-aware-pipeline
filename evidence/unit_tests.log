@@ -1,0 +1,12 @@
+test_bad_boundary_and_duplicate (test_pipeline.MarkerTests.test_bad_boundary_and_duplicate) ... ok
+test_epoch_bounds (test_pipeline.MarkerTests.test_epoch_bounds) ... ok
+test_pulses_sign_and_first_cycle (test_pipeline.MarkerTests.test_pulses_sign_and_first_cycle) ... ok
+test_band_integrals (test_pipeline.NumericalTests.test_band_integrals) ... ok
+test_connectivity_reference (test_pipeline.NumericalTests.test_connectivity_reference) ... ok
+test_spectral_partition (test_pipeline.NumericalTests.test_spectral_partition) ... ok
+test_statistics (test_pipeline.NumericalTests.test_statistics) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.056s
+
+OK

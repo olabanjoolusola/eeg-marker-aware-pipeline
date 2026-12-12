@@ -1,0 +1,50 @@
+2026-12-12 10:05:41,650Z INFO Start UTC 2026-12-12T10:05:41.624328+00:00; source release ds008496 v1.0.3; Python 3.12.16
+2026-12-12 10:05:42,818Z INFO Verified 30 recording and 48 metadata files
+2026-12-12 10:05:42,820Z INFO FIR coefficients: 845 taps (3.300781 seconds)
+2026-12-12 10:05:42,927Z INFO BEGIN sub-001 Active: 601088 samples, 58 raw channels
+2026-12-12 10:05:44,858Z INFO sub-001 marker pulses=14, EEGLAB=1, BIDS=1; primary retention 0.877; ICA converged
+2026-12-12 10:05:45,791Z INFO END sub-001; primary matched A/B/task={'subject': 'sub-001', 'group': 'Active', 'policy': 'primary', 'available_A': 12, 'available_B': 14, 'available_task': 12, 'pair_A_task': 12, 'pair_B_task': 12, 'common_three_state': 12, 'baseline_only_match': 12}
+2026-12-12 10:05:45,879Z INFO BEGIN sub-002 Active: 640256 samples, 60 raw channels
+2026-12-12 10:05:46,967Z INFO sub-002 marker pulses=15, EEGLAB=1, BIDS=1; primary retention 0.867; ICA converged
+2026-12-12 10:05:47,796Z INFO END sub-002; primary matched A/B/task={'subject': 'sub-002', 'group': 'Active', 'policy': 'primary', 'available_A': 13, 'available_B': 15, 'available_task': 13, 'pair_A_task': 13, 'pair_B_task': 13, 'common_three_state': 13, 'baseline_only_match': 13}
+2026-12-12 10:05:47,916Z INFO BEGIN sub-003 Active: 784640 samples, 59 raw channels
+2026-12-12 10:05:49,274Z INFO sub-003 marker pulses=14, EEGLAB=4, BIDS=4; primary retention 0.971; ICA converged
+2026-12-12 10:05:50,470Z INFO END sub-003; primary matched A/B/task={'subject': 'sub-003', 'group': 'Active', 'policy': 'primary', 'available_A': 14, 'available_B': 15, 'available_task': 15, 'pair_A_task': 14, 'pair_B_task': 15, 'common_three_state': 14, 'baseline_only_match': 14}
+2026-12-12 10:05:50,558Z INFO BEGIN sub-004 Active: 558848 samples, 60 raw channels
+2026-12-12 10:05:51,478Z INFO sub-004 marker pulses=15, EEGLAB=1, BIDS=1; primary retention 0.977; ICA converged
+2026-12-12 10:05:52,436Z INFO END sub-004; primary matched A/B/task={'subject': 'sub-004', 'group': 'Active', 'policy': 'primary', 'available_A': 13, 'available_B': 15, 'available_task': 14, 'pair_A_task': 13, 'pair_B_task': 14, 'common_three_state': 13, 'baseline_only_match': 13}
+2026-12-12 10:05:52,508Z INFO BEGIN sub-005 Active: 536576 samples, 60 raw channels
+2026-12-12 10:05:53,401Z INFO sub-005 marker pulses=15, EEGLAB=1, BIDS=1; primary retention 0.994; ICA converged
+2026-12-12 10:05:54,374Z INFO END sub-005; primary matched A/B/task={'subject': 'sub-005', 'group': 'Active', 'policy': 'primary', 'available_A': 14, 'available_B': 15, 'available_task': 14, 'pair_A_task': 14, 'pair_B_task': 14, 'common_three_state': 14, 'baseline_only_match': 14}
+2026-12-12 10:05:54,433Z INFO BEGIN sub-006 Active: 495872 samples, 60 raw channels
+2026-12-12 10:05:55,243Z INFO sub-006 marker pulses=15, EEGLAB=1, BIDS=1; primary retention 0.967; ICA converged
+2026-12-12 10:05:56,112Z INFO END sub-006; primary matched A/B/task={'subject': 'sub-006', 'group': 'Active', 'policy': 'primary', 'available_A': 13, 'available_B': 14, 'available_task': 13, 'pair_A_task': 13, 'pair_B_task': 13, 'common_three_state': 13, 'baseline_only_match': 13}
+2026-12-12 10:05:56,177Z INFO BEGIN sub-007 Active: 547840 samples, 60 raw channels
+2026-12-12 10:05:57,134Z INFO sub-007 marker pulses=14, EEGLAB=1, BIDS=1; primary retention 0.980; ICA converged
+2026-12-12 10:05:57,983Z INFO END sub-007; primary matched A/B/task={'subject': 'sub-007', 'group': 'Active', 'policy': 'primary', 'available_A': 15, 'available_B': 14, 'available_task': 13, 'pair_A_task': 13, 'pair_B_task': 13, 'common_three_state': 13, 'baseline_only_match': 14}
+2026-12-12 10:05:58,062Z INFO BEGIN sub-008 Active: 597504 samples, 60 raw channels
+2026-12-12 10:05:59,042Z INFO sub-008 marker pulses=16, EEGLAB=1, BIDS=1; primary retention 0.996; ICA converged
+2026-12-12 10:05:59,992Z INFO END sub-008; primary matched A/B/task={'subject': 'sub-008', 'group': 'Active', 'policy': 'primary', 'available_A': 14, 'available_B': 14, 'available_task': 12, 'pair_A_task': 12, 'pair_B_task': 12, 'common_three_state': 12, 'baseline_only_match': 14}
+2026-12-12 10:05:59,998Z INFO BEGIN sub-009 Passive: 45312 samples, 60 raw channels
+2026-12-12 10:06:00,145Z INFO sub-009 marker pulses=7, EEGLAB=1, BIDS=1; primary retention 0.716; ICA converged
+2026-12-12 10:06:00,528Z INFO END sub-009; primary matched A/B/task={'subject': 'sub-009', 'group': 'Passive', 'policy': 'primary', 'available_A': 12, 'available_B': 9, 'available_task': 10, 'pair_A_task': 10, 'pair_B_task': 9, 'common_three_state': 9, 'baseline_only_match': 9}
+2026-12-12 10:06:00,537Z INFO BEGIN sub-010 Passive: 65792 samples, 60 raw channels
+2026-12-12 10:06:00,762Z INFO sub-010 marker pulses=7, EEGLAB=1, BIDS=1; primary retention 0.992; ICA converged
+2026-12-12 10:06:01,790Z INFO END sub-010; primary matched A/B/task={'subject': 'sub-010', 'group': 'Passive', 'policy': 'primary', 'available_A': 15, 'available_B': 15, 'available_task': 15, 'pair_A_task': 15, 'pair_B_task': 15, 'common_three_state': 15, 'baseline_only_match': 15}
+2026-12-12 10:06:01,796Z INFO BEGIN sub-011 Passive: 38400 samples, 60 raw channels
+2026-12-12 10:06:01,946Z INFO sub-011 marker pulses=7, EEGLAB=1, BIDS=1; primary retention 0.973; ICA converged
+2026-12-12 10:06:02,993Z INFO END sub-011; primary matched A/B/task={'subject': 'sub-011', 'group': 'Passive', 'policy': 'primary', 'available_A': 15, 'available_B': 15, 'available_task': 15, 'pair_A_task': 15, 'pair_B_task': 15, 'common_three_state': 15, 'baseline_only_match': 15}
+2026-12-12 10:06:03,000Z INFO BEGIN sub-012 Passive: 51456 samples, 60 raw channels
+2026-12-12 10:06:03,143Z INFO sub-012 marker pulses=7, EEGLAB=1, BIDS=1; primary retention 0.870; ICA converged
+2026-12-12 10:06:03,602Z INFO END sub-012; primary matched A/B/task={'subject': 'sub-012', 'group': 'Passive', 'policy': 'primary', 'available_A': 15, 'available_B': 15, 'available_task': 10, 'pair_A_task': 10, 'pair_B_task': 10, 'common_three_state': 10, 'baseline_only_match': 15}
+2026-12-12 10:06:03,608Z INFO BEGIN sub-013 Passive: 43264 samples, 58 raw channels
+2026-12-12 10:06:03,759Z INFO sub-013 marker pulses=7, EEGLAB=1, BIDS=1; primary retention 0.952; ICA converged
+2026-12-12 10:06:04,550Z INFO END sub-013; primary matched A/B/task={'subject': 'sub-013', 'group': 'Passive', 'policy': 'primary', 'available_A': 15, 'available_B': 15, 'available_task': 14, 'pair_A_task': 14, 'pair_B_task': 14, 'common_three_state': 14, 'baseline_only_match': 15}
+2026-12-12 10:06:04,556Z INFO BEGIN sub-014 Passive: 40704 samples, 60 raw channels
+2026-12-12 10:06:04,680Z INFO sub-014 marker pulses=7, EEGLAB=1, BIDS=1; primary retention 0.949; ICA converged
+2026-12-12 10:06:05,508Z INFO END sub-014; primary matched A/B/task={'subject': 'sub-014', 'group': 'Passive', 'policy': 'primary', 'available_A': 14, 'available_B': 14, 'available_task': 15, 'pair_A_task': 14, 'pair_B_task': 14, 'common_three_state': 14, 'baseline_only_match': 14}
+2026-12-12 10:06:05,515Z INFO BEGIN sub-015 Passive: 41728 samples, 60 raw channels
+2026-12-12 10:06:05,724Z INFO sub-015 marker pulses=7, EEGLAB=1, BIDS=1; primary retention 1.000; ICA converged
+2026-12-12 10:06:06,738Z INFO END sub-015; primary matched A/B/task={'subject': 'sub-015', 'group': 'Passive', 'policy': 'primary', 'available_A': 15, 'available_B': 15, 'available_task': 15, 'pair_A_task': 15, 'pair_B_task': 15, 'common_three_state': 15, 'baseline_only_match': 15}
+2026-12-12 10:06:06,738Z INFO All 15 participants completed; generating explicit output tables
+2026-12-12 10:06:31,850Z INFO All analytical and report gates passed; 15 participants, 167 markers

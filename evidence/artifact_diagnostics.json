@@ -1,0 +1,12 @@
+{
+  "n": 15,
+  "primary_retention_min": 0.715909090909,
+  "primary_retention_max": 1.0,
+  "line_ratio_gt3": 7,
+  "line_ratio_max": 254.240546253,
+  "post_notch_ratio_max": 0.00275607910854,
+  "ica_converged": 15,
+  "ica_removed_components": 42,
+  "ica_frontal_rms_change_ratio_min": 0.422263020226,
+  "ica_frontal_rms_change_ratio_max": 1.11693733645
+}
